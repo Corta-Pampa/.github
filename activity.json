@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-12-12T20:02:07.867Z",
+  "org": "Corta-Pampa",
+  "repos_scanned": 15,
+  "last": {
+    "at": "2026-12-11T17:32:12Z",
+    "type": "IssuesEvent",
+    "kind": "issue",
+    "actor": "Pauldelacv",
+    "repo": null,
+    "private": true
+  },
+  "by_user": {
+    "Zindure": null,
+    "Pauldelacv": {
+      "at": "2026-12-11T17:32:12Z",
+      "type": "IssuesEvent",
+      "kind": "issue",
+      "actor": "Pauldelacv",
+      "repo": null,
+      "private": true
+    }
+  }
+}
