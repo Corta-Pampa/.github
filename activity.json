@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-12-19T15:37:36.633Z",
+  "org": "Corta-Pampa",
+  "repos_scanned": 15,
+  "last": {
+    "at": "2026-12-15T14:38:28Z",
+    "type": "PullRequestEvent",
+    "kind": "pull request",
+    "actor": "Zindure",
+    "repo": null,
+    "private": true
+  },
+  "by_user": {
+    "Zindure": {
+      "at": "2026-12-15T14:38:28Z",
+      "type": "PullRequestEvent",
+      "kind": "pull request",
+      "actor": "Zindure",
+      "repo": null,
+      "private": true
+    },
+    "Pauldelacv": {
+      "at": "2026-12-11T17:32:12Z",
+      "type": "IssuesEvent",
+      "kind": "issue",
+      "actor": "Pauldelacv",
+      "repo": null,
+      "private": true
+    }
+  }
+}
